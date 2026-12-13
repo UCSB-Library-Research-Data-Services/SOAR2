@@ -37,7 +37,7 @@ home_card_description: "Learn practical strategies for documenting research so y
 ## Slides
 
 <iframe
-  src="https://docs.google.com/presentation/d/14fZ4H6IIfklW_kEhQxADOjaShuQdQ5NPRavQ_EI1pDc/preview"                  
+  src="{{ '/session_materials/Module3_Documentation_SLIDES.pdf' | relative_url }}#view=FitH"               
   title="SOAR2 Module 3 Slide Deck"
   style="
     width: 100%;

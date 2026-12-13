@@ -34,18 +34,10 @@ home_card_description: "Explore how research is shared through publications, pre
 
 ---
 
-## Handouts
-
-* Make a copy of [the Google Doc](https://docs.google.com/document/d/1oQb8hqSzIOu5z6nncyHcMr7yVppDwoMVBeOIk7NABTE/copy) (remember to sign-in to your UCSB Google Account), OR
-* Download the [PDF version](https://drive.google.com/uc?export=download&id=13P6For9WsZhyB8dNdujOYZJtRDCGg3y_)
-
-<br>
-
-
 ## Slides
 
 <iframe
-  src="https://docs.google.com/presentation/d/18SdCeku1p5MA0IvE5T8VIiuJS2nvINqe5t4WdpssLvA/preview"                  
+  src="{{ '/session_materials/Module4_CommunicatingResearch_SLIDES.pdf' | relative_url }}#view=FitH"
   title="SOAR2 Module 4 Slide Deck"
   style="
     width: 100%;
@@ -56,5 +48,10 @@ home_card_description: "Explore how research is shared through publications, pre
   ">
 </iframe>
 
+## Handouts
+
+Download the [PDF version](/session_materials/Module4_CommunicatingResearch_Handouts.pdf)
+
+<br>
 
 <br>

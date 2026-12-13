@@ -34,18 +34,10 @@ home_card_description: "Build your professional research identity and create a r
 
 ---
 
-## Handouts
-
-* Make a copy of [the Google Doc](https://docs.google.com/document/d/1vFMYYW_fHq2XdmmLM792Yu63A6aUn4-NxqzZA5YD7BY/copy) (remember to sign-in to your UCSB Google Account), **OR**
-* Download the [PDF version](https://drive.google.com/uc?export=download&id=1CL4tWxYsxBfPaU2eOb-kAyB6RFTPKU1H)
-
-<br>
-
-
 ## Slides
 
 <iframe
-  src="https://docs.google.com/presentation/d/1n0yIh0sdrJsD9tIMjJCNc-wkDW5KJEokypnfgb02y5k/preview"                  
+  src="{{ '/session_materials/Module6_ResearchIdentity_SLIDES.pdf' | relative_url }}#view=FitH"
   title="SOAR2 Module 6 Slide Deck"
   style="
     width: 100%;
@@ -55,5 +47,11 @@ home_card_description: "Build your professional research identity and create a r
     display: block;
   ">
 </iframe>
+
+<br>
+
+## Handouts
+
+Download the [PDF version](/session_materials/Module6_ResearchIdentity_SLIDES.pdf)
 
 <br>
