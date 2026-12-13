@@ -48,10 +48,10 @@ home_card_description: "Explore how research is shared through publications, pre
   ">
 </iframe>
 
+<br>
+
 ## Handouts
 
 View and download the [PDF handouts]({{ '/session_materials/Module4_CommunicatingResearch_Handouts.pdf' | relative_url }}){:target="_blank" rel="noopener"}
-
-<br>
 
 <br>
