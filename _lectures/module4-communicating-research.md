@@ -50,6 +50,10 @@ home_card_description: "Explore how research is shared through publications, pre
 
 <br>
 
+⬇️ <a href="{{ '/session_materials/Module4_CommunicatingResearch_SLIDES.pdf' | relative_url }}" download>Download the slides for Module 4</a>
+
+<br>
+
 ## Handouts
 
 View and download the [PDF handouts]({{ '/session_materials/Module4_CommunicatingResearch_Handouts.pdf' | relative_url }}){:target="_blank" rel="noopener"}

@@ -49,3 +49,7 @@ home_card_description: "Learn practical strategies for documenting research so y
 </iframe>
 
 <br>
+
+⬇️ <a href="{{ '/session_materials/Module3_Documentation_SLIDES.pdf' | relative_url }}" download>Download the slides for Module 3.</a>
+
+<br>

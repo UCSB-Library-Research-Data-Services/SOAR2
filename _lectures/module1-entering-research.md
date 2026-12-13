@@ -52,7 +52,7 @@ home_card_description: "Explore the research lifecycle, refine a research questi
 
 <br>
 
-⬇️ <a href="{{ '/session_materials/Module1_EnteringResearch_SLIDES.pdf' | relative_url }}" download>Download the slides here.</a>
+⬇️ <a href="{{ '/session_materials/Module1_EnteringResearch_SLIDES.pdf' | relative_url }}" download>Download the slides for Module 1</a>
 
 <br>
 

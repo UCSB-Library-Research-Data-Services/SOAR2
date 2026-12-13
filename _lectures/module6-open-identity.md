@@ -50,6 +50,10 @@ home_card_description: "Build your professional research identity and create a r
 
 <br>
 
+⬇️ <a href="{{ '/session_materials/Module6_ResearchIdentity_SLIDES.pdf' | relative_url }}" download>Download the slides for Module 6</a>
+
+<br>
+
 ## Handouts
 
 View and download the [PDF handouts]({{ '/session_materials/Module6_ResearchIdentity_Handouts.pdf' | relative_url }}){:target="_blank" rel="noopener"}
