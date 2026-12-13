@@ -55,6 +55,6 @@ home_card_description: "Explore the research lifecycle, refine a research questi
 
 ## Handouts
 
-Download the [PDF version](/session_materials/Module1_EnteringResearch_Handouts.pdf)
+View and download the [PDF handout]({{ '/session_materials/Module1_EnteringResearch_Handouts.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 
 <br>

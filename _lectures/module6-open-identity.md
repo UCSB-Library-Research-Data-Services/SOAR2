@@ -52,6 +52,6 @@ home_card_description: "Build your professional research identity and create a r
 
 ## Handouts
 
-Download the [PDF version](/session_materials/Module6_ResearchIdentity_SLIDES.pdf)
+View and download the [PDF handouts]({{ '/session_materials/Module6_ResearchIdentity_Handouts.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 
 <br>
